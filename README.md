@@ -42,7 +42,7 @@ icm-harness/                 repo root = skill folder
     ├── method.md            the ICM method, corrected and organised
     ├── changes-from-pdf.md  corrections to the source PDF, sources
     ├── chat-notes.md        design notes: ICM vs agent frameworks, naming
-    └── source/              original PDF and the original single-file setup spec
+    └── source/              the original single-file setup spec
 ```
 
 ## Test

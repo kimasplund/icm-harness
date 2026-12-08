@@ -4,7 +4,7 @@ From the claude.ai chat where this was built (2026-12-08). Condensed.
 
 ## Origin
 
-The source PDF (`source/ICM-Agent-Manual.pdf`) turned out to be a Gemini summary of a real, maintained repo, RinDig/icm-architect, which already packages the method as an Agent Skill and is more complete and current than the PDF. So instead of rebuilding the method from the PDF, the setup installs the upstream skill at a pinned commit, adds the Claude Code enforcement layer (this repo), and records the PDF's errors in [changes-from-pdf.md](changes-from-pdf.md).
+The source was an "ICM Agent Manual" PDF, which turned out to be a Gemini summary of a real, maintained repo, RinDig/icm-architect, which already packages the method as an Agent Skill and is more complete and current than the PDF. So instead of rebuilding the method from the PDF, the setup installs the upstream skill at a pinned commit, adds the Claude Code enforcement layer (this repo), and records the PDF's errors in [changes-from-pdf.md](changes-from-pdf.md).
 
 The first version was a single self-installing spec (`source/ICM-Claude-Code-Setup.original.md`) carrying all 12 files with SHA-256 hashes. It still works on its own, but it installs the skill under the old name `icm-claude-code`. This repo replaces it: `SETUP.md` clones the repo instead of embedding files.
 
