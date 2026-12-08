@@ -67,9 +67,9 @@ The repo root is the skill folder, so the install is a clone (or a link to a loc
 
 If `~/.claude/skills/icm-harness/` already exists, stop and ask (rename it to `icm-harness.bak-<date>` with their yes, then continue). If an older `~/.claude/skills/icm-claude-code/` exists (the pre-rename version), tell the person and ask whether to remove it, since both would wire the same files.
 
-- **From GitHub** (once published; replace `<owner>`):
+- **From GitHub:**
   ```
-  git clone https://github.com/<owner>/icm-harness.git ~/.claude/skills/icm-harness
+  git clone https://github.com/kimasplund/icm-harness.git ~/.claude/skills/icm-harness
   ```
 - **From a local checkout** (development; edits to the checkout take effect immediately):
   ```
