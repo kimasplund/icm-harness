@@ -16,7 +16,7 @@ Request: `$ARGUMENTS`. The first token is the stage number; the rest, if any, is
    Then go to step 4.
 3. **No verdict given**: do what the `## Check` section names.
    - **Person**: write nothing. List the files to open and the pass criteria word for word, then say: reply `/icm-check <NN> pass` or `/icm-check <NN> fail: <why>`. Stop.
-   - **Script**: run the named command from the workspace root. Exit 0 with no reported failure is `pass`; otherwise `fail: <first error line>`. Write `output/check.md`: the verdict line, `checked-by: script`, `command: <command>`, then the last 20 lines of output in a fenced block.
+   - **Script**: run the named command from the workspace root. Exit 0 with no reported failure is `pass`; otherwise `fail: <first error line>`. Write `output/check.md`: the verdict line, `checked-by: script`, `command: <command>`, then the last 20 lines of output in a fenced block. If the command writes `output/check.md` itself, keep that file as it is and report it.
    - **Small model**: invoke the `icm-checker` subagent with only the pass criteria (verbatim) and the output file paths. Write `output/check.md`: its first line, `checked-by: icm-checker`, then its criterion lines.
    - **Vague check** ("review it", no criteria): do not invent criteria. Say the contract needs a concrete check and stop.
 4. Run `python3 -I _tools/icm_status.py --brief` and report it. On `fail`, say what failed and stop; fix nothing unless asked.
