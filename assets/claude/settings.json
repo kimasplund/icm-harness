@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "ask": [
+      "Edit(**/_shared/**)",
+      "Edit(**/_templates/**)",
+      "Edit(**/output/check.md)"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I \"$CLAUDE_PROJECT_DIR\"/_tools/icm_status.py --brief",
+            "timeout": 20
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I \"$CLAUDE_PROJECT_DIR\"/_tools/icm_gate.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
